@@ -1,4 +1,12 @@
-# 拾证演示样片
+# 拾证产品录屏与样片
+
+## 一分钟产品使用录屏
+
+[在线播放](https://zylnb666.xyz/tidetrace-demo/watch.html) · [下载 MP4](tidetrace-60s-live.mp4) · [打开评委 Demo](https://zylnb666.xyz/tidetrace-demo/)
+
+录制于实际公开 Demo。画面依次展示打开示例、切换候选、查看原始证据、进入批次分析。使用公开只读的合成样本。
+
+## 46 秒界面样片
 
 [播放或下载 MP4](https://raw.githubusercontent.com/zyl87788408/tidetrace-competition-progress/main/submission/demo/tidetrace-demo.mp4) · [仓库内的视频文件](tidetrace-demo.mp4)
 

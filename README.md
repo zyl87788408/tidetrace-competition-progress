@@ -12,10 +12,16 @@
 | --- | --- |
 | [项目进度报告](submission/progress.md) | 产品问题、完成情况、已验证范围和后续里程碑 |
 | [设计说明与界面稿](submission/design/README.md) | 采集、历史检索、证据档案、分析的流程和实测界面 |
-| [演示样片](submission/demo/README.md) | 约 46 秒无声演示，以及现场演示脚本 |
+| [演示样片](submission/demo/README.md) | 一分钟实际操作录屏、46 秒工程界面样片和现场演示脚本 |
 | [测试与交付证据](submission/verification.md) | 自动化、Windows 实机和公开下载的验证范围 |
 | [技术说明](README-TECHNICAL.md) | 本地运行、部署与构建 |
 | [隐私、AI 与数据来源](docs/AI_USAGE_AND_DATA_SOURCES.md) | 工程样本、模型和数据发布口径 |
+
+## 在线体验
+
+[评委在线 Demo](https://zylnb666.xyz/tidetrace-demo/) · [一分钟真实操作录屏](https://zylnb666.xyz/tidetrace-demo/watch.html)
+
+免登录，提供合成样本的历史候选对照、原始证据和批次分析。公开演示为只读。
 
 ## 体验软件
 
