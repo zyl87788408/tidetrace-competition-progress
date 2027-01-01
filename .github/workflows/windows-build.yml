@@ -1,0 +1,71 @@
+name: Build Windows desktop release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  windows-x64:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.24.0"
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12.10"
+          architecture: "x64"
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup --version=6.7.1 --yes --no-progress
+
+      - name: Run automated API and scoring tests
+        shell: pwsh
+        run: npm test
+
+      - name: Run real Chromium click-level acceptance
+        timeout-minutes: 5
+        shell: pwsh
+        run: npm run test:browser -- --report outputs/windows-browser-report.json --evidence-dir outputs/windows-browser-evidence
+
+      - name: Upload browser diagnostics on failure
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: TideTrace-browser-diagnostics
+          if-no-files-found: ignore
+          path: |
+            outputs/windows-browser-report.json
+            outputs/windows-browser-evidence/
+
+      - name: Build self-contained EXE and offline installer
+        shell: pwsh
+        run: ./packaging/windows/build.ps1 -Iscc "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+
+      - name: Upload Windows deliverables and evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: TideTrace-Windows-x64
+          if-no-files-found: error
+          path: |
+            outputs/windows/TideTrace-Setup-x64.exe
+            outputs/windows/TideTrace-Portable-x64.zip
+            outputs/windows/windows-build-info.json
+            outputs/windows-browser-report.json
+            outputs/windows-browser-evidence/

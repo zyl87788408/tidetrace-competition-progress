@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta name="description" content="TideTrace 拾证 — 基于视觉检索、可追溯、可重新调查的环境证据档案。">
+  <title>TideTrace｜拾证</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app" aria-live="polite">
+    <div class="boot-screen">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 34 26" fill="none">
+          <path d="M3 8.5c4.5-5.8 8.2 4.3 13-.2 4.1-3.9 7.2 1.8 14.8-2.8" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M3 14.5c5.2-4.1 8.1 3.2 13-.1 4.4-3 8 2.5 14.8-.9" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" opacity=".72"/>
+        </svg>
+      </div>
+      <p>TideTrace｜拾证</p>
+    </div>
+  </div>
+  <div id="toast-root" class="toast-root" aria-live="assertive"></div>
+  <div id="modal-root"></div>
+  <noscript>需要启用 JavaScript 才能使用 TideTrace。</noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

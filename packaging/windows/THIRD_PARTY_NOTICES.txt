@@ -1,0 +1,97 @@
+TideTrace | 拾证 — Third-Party Notices
+=====================================
+
+This package redistributes self-contained runtimes and a frozen vision model.
+Upstream license texts collected from the pinned runtime/wheel distributions
+are stored under runtime\licenses. Where a vendor controls installation and
+redistribution terms, the official terms are identified below.
+
+Runtime and model components
+----------------------------
+
+Node.js 24.24.0
+  License: MIT
+  Project: https://github.com/nodejs/node
+  License text: runtime\licenses\Node.js-LICENSE.txt
+
+Python 3.12.10
+  License: Python Software Foundation License Version 2
+  Project: https://www.python.org/
+  License text: runtime\licenses\Python-LICENSE.txt
+
+ONNX Runtime 1.32.0
+  License: MIT
+  Project: https://github.com/microsoft/onnxruntime
+  License text: runtime\licenses\ONNX-Runtime-LICENSE.txt
+
+NumPy 2.6.0
+  License: BSD-3-Clause
+  Project: https://github.com/numpy/numpy
+  License text: collected from the pinned wheel under
+  runtime\licenses\python-packages.
+
+Pillow 12.3.0
+  License: HPND
+  Project: https://github.com/python-pillow/Pillow
+  License text: collected from the pinned wheel under
+  runtime\licenses\python-packages.
+
+Requests 2.34.2 and transitive Python wheels
+  License: Apache-2.0 and the licenses declared by each pinned wheel.
+  Project: https://github.com/psf/requests
+  License text: collected from every installed *.dist-info directory under
+  runtime\licenses\python-packages.
+
+DINOv2-small ONNX
+  Model: https://huggingface.co/onnx-community/dinov2-small-ONNX
+  Fixed revision: 08c606e3123472a388efa59181b677d428f69bbd
+  Upstream project: https://github.com/facebookresearch/dinov2
+  License: Apache-2.0
+  License text: runtime\licenses\DINOv2-Apache-2.0-LICENSE.txt
+  The model is provided without any representation that Facebook or the
+  model publisher endorses TideTrace.
+
+.NET 10 runtime
+  License: MIT
+  Project: https://github.com/dotnet/runtime
+  License texts: runtime\licenses\dotnet-runtime-LICENSE.txt and
+  runtime\licenses\dotnet-runtime-ThirdPartyNotices.txt
+
+Microsoft Edge WebView2 SDK and Runtime
+  The application embeds the WebView2 SDK and redistributes the official
+  Evergreen Standalone Installer for offline installation when the Runtime is
+  absent. The Runtime is installed by Microsoft's installer and is not
+  extracted or modified by TideTrace.
+  Distribution guidance:
+  https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution
+  Applicable Microsoft license terms and any license files shipped in the
+  pinned NuGet package are collected under runtime\licenses\WebView2-SDK.
+
+Microsoft Visual C++ 2015-2022 Redistributable (x64) 14.44.35211.0
+  ONNX Runtime's native Python extension imports MSVCP140.dll,
+  MSVCP140_1.dll, VCRUNTIME140.dll and VCRUNTIME140_1.dll. TideTrace therefore
+  bundles Microsoft's unmodified official x64 redistributable installer and
+  installs it through Inno Setup, or prompts for administrator approval from
+  the portable build when those shared libraries are absent.
+  Official product and redistribution guidance:
+  https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+  Microsoft Visual Studio license terms:
+  https://visualstudio.microsoft.com/license-terms/
+
+Build-time tools (not required at runtime)
+------------------------------------------
+
+Inno Setup 6.x is used to compile the installer and is not invoked by the
+installed application. The build downloads the official Simplified Chinese
+language file and Inno Setup license from the pinned jrsoftware/issrc commit
+cfdf48923178df4b4f040e038b423aa555a61ffc, verifies both by SHA-256, and
+redistributes the license at runtime\licenses\Inno-Setup-LICENSE.txt.
+See https://jrsoftware.org/isinfo.php.
+
+Source and license inventory
+----------------------------
+
+The maintained human-readable inventory, including commercial-use notes and
+sources, is docs/OPEN_SOURCE_LICENSES.md in the TideTrace source repository.
+This notice is not legal advice. Organizations should review the collected
+upstream texts before redistribution.

@@ -1,0 +1,8 @@
+{
+  "serverUrl": "https://your-tidetrace-host.example",
+  "workerName": "Windows vision worker",
+  "token": "COPY_FROM_PRIVATE_SERVER_DATA_WORKER_CONFIG_JSON",
+  "model": "dinov2-small-onnx",
+  "modelPath": "./models/dinov2-small.onnx",
+  "modelDir": "./models"
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">TideTrace technical architecture</title>
+  <desc id="desc">Mobile PWA or the Windows WebView2 desktop shell connects to a lightweight Node server with SQLite and SSE. The Windows desktop package embeds Node, Python, WebView2 and the pinned vision model while retaining a separate user data directory.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f3f6f4}.ink{fill:#071c2c}.panel{fill:#fff;stroke:#cfdcd8;stroke-width:2}
+      .ocean{fill:#0d8d96}.cyan{fill:#17b5b0}.muted{fill:#5d737d}.line{stroke:#7d9ba5;stroke-width:3;fill:none}
+      .dash{stroke:#0d8d96;stroke-width:3;stroke-dasharray:9 8;fill:none;marker-end:url(#arrow)}
+      .solid{stroke:#526a75;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .title{font:700 34px system-ui,-apple-system,Segoe UI,sans-serif;fill:#071c2c}
+      .h{font:700 21px system-ui,-apple-system,Segoe UI,sans-serif;fill:#071c2c}
+      .p{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:#48606b}
+      .s{font:13px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#48606b}
+      .tag{font:700 12px system-ui,-apple-system,Segoe UI,sans-serif;fill:#0d8d96;letter-spacing:1.4px}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526a75"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="900" class="bg"/>
+  <text x="64" y="72" class="title">TideTrace｜拾证 · 可重新调查的环境证据档案</text>
+  <text x="64" y="104" class="p">PWA 或 Windows WebView2 桌面壳 · 原图不可变 · 本地模型与轻量检索 · 人工确认才进入主统计</text>
+
+  <rect x="64" y="158" width="332" height="252" rx="20" class="panel"/>
+  <text x="90" y="198" class="tag">FIELD PWA / DESKTOP SHELL</text>
+  <text x="90" y="231" class="h">手机 · iPad PWA · Windows 桌面</text>
+  <text x="90" y="268" class="p">• 拍照 / 批量上传 / 九宫格</text>
+  <text x="90" y="296" class="p">• 清晰度、偏暗、dHash 重复提示</text>
+  <text x="90" y="324" class="p">• IndexedDB 离线队列</text>
+  <text x="90" y="352" class="p">• 检索复核 / 分析 / 报告</text>
+  <text x="90" y="384" class="s">Service Worker: shell cache v4</text>
+
+  <rect x="1044" y="158" width="332" height="252" rx="20" class="panel"/>
+  <text x="1070" y="198" class="tag">LOCAL VISION · WINDOWS CPU</text>
+  <text x="1070" y="231" class="h">Python ONNX Worker</text>
+  <text x="1070" y="268" class="p">• 固定 revision DINOv2-small ONNX</text>
+  <text x="1070" y="296" class="p">• 88.5 MB · CPUExecutionProvider</text>
+  <text x="1070" y="324" class="p">• 384 维 CLS 向量 · L2 归一化</text>
+  <text x="1070" y="352" class="p">• SSE 接任务，无高频轮询</text>
+  <text x="1070" y="384" class="s">SHA-256 + size verified before load</text>
+
+  <rect x="432" y="146" width="576" height="492" rx="24" fill="#071c2c"/>
+  <text x="466" y="190" class="tag" style="fill:#38d0ca">CLOUD SERVER · 2 vCPU / 4 GB</text>
+  <text x="466" y="226" style="font:700 25px system-ui;fill:#fff">Node.js 24 · 零第三方运行时依赖</text>
+
+  <rect x="466" y="258" width="236" height="128" rx="14" fill="#102e42"/>
+  <text x="488" y="290" style="font:700 17px system-ui;fill:#fff">REST + Auth + RBAC</text>
+  <text x="488" y="318" class="p" style="fill:#b8cdd5">项目 / 邀请 / 批次 / 类别</text>
+  <text x="488" y="342" class="p" style="fill:#b8cdd5">记录员 · 审核员 · 管理员</text>
+  <text x="488" y="366" class="p" style="fill:#b8cdd5">Cookie / role / validation</text>
+
+  <rect x="738" y="258" width="236" height="128" rx="14" fill="#102e42"/>
+  <text x="760" y="290" style="font:700 17px system-ui;fill:#fff">SSE EventHub</text>
+  <text x="760" y="318" class="p" style="fill:#b8cdd5">Worker 任务派发与租约</text>
+  <text x="760" y="342" class="p" style="fill:#b8cdd5">项目实时更新</text>
+  <text x="760" y="366" class="p" style="fill:#b8cdd5">15 秒心跳</text>
+
+  <rect x="466" y="414" width="236" height="190" rx="14" fill="#102e42"/>
+  <text x="488" y="446" style="font:700 17px system-ui;fill:#fff">SQLite WAL</text>
+  <text x="488" y="474" class="p" style="fill:#b8cdd5">原图哈希与不可变证据</text>
+  <text x="488" y="498" class="p" style="fill:#b8cdd5">向量 BLOB / 任务 / 反馈</text>
+  <text x="488" y="522" class="p" style="fill:#b8cdd5">只追加 revision 历史</text>
+  <text x="488" y="546" class="p" style="fill:#b8cdd5">批次归一化与统计</text>
+  <text x="488" y="578" class="s" style="fill:#7ce3dd">node:sqlite · no npm deps</text>
+
+  <rect x="738" y="414" width="236" height="190" rx="14" fill="#102e42"/>
+  <text x="760" y="446" style="font:700 17px system-ui;fill:#fff">精确余弦检索</text>
+  <text x="760" y="474" class="p" style="fill:#b8cdd5">日期 / 区域 / 批次</text>
+  <text x="760" y="498" class="p" style="fill:#b8cdd5">类别 / 人工状态过滤</text>
+  <text x="760" y="522" class="p" style="fill:#b8cdd5">Top-K 排序 + 原图定位</text>
+  <text x="760" y="546" class="p" style="fill:#b8cdd5">score ≠ accuracy</text>
+  <text x="760" y="578" class="s" style="fill:#7ce3dd">Float32Array · exact scan</text>
+
+  <rect x="432" y="676" width="270" height="148" rx="20" class="panel"/>
+  <text x="460" y="714" class="tag">EVIDENCE OUTPUTS</text>
+  <text x="460" y="746" class="h">CSV · PDF · Print</text>
+  <text x="460" y="780" class="p">统计数字 → 物品 ID → 原图</text>
+  <text x="460" y="805" class="p">撤回 / 恢复 / 修订回退</text>
+
+  <rect x="738" y="676" width="270" height="148" rx="20" class="panel"/>
+  <text x="766" y="714" class="tag">RECOVERY</text>
+  <text x="766" y="746" class="h">一致性备份</text>
+  <text x="766" y="780" class="p">VACUUM INTO + 图片 + SHA-256</text>
+  <text x="766" y="805" class="p">恢复前逐文件校验</text>
+
+  <path d="M 396 248 C 430 248 420 300 466 300" class="solid"/>
+  <text x="398" y="224" class="s">HTTPS / same-origin API</text>
+  <path d="M 1044 248 C 964 248 980 320 974 322" class="dash"/>
+  <text x="950" y="224" class="s">SSE jobs · idempotent results</text>
+  <path d="M 702 322 L 738 322" class="line"/>
+  <path d="M 584 386 L 584 414" class="line"/>
+  <path d="M 856 386 L 856 414" class="line"/>
+  <path d="M 702 510 L 738 510" class="line"/>
+
+  <text x="64" y="868" class="s">Status: Stage 3 Linux browser verified; Windows EXE/runtime, real DINOv2 inference and the 90-item blind test are not yet verified.</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "protocolVersion": "tidetrace-blind-v1",
+  "sampleSource": "REPLACE_WITH_real_physical_items",
+  "executedAt": null,
+  "operators": {
+    "archiveBuilder": "",
+    "independentQuerySetter": "",
+    "reviewer": ""
+  },
+  "archiveItemCount": 0,
+  "archiveBatchCount": 0,
+  "queries": [],
+  "errors": {
+    "beforeReview": null,
+    "afterReview": null
+  },
+  "workflowChecks": {
+    "duplicateUploadIdempotent": false,
+    "aiOmissionManualSupplement": false,
+    "notes": ""
+  },
+  "costs": {
+    "placementSeconds": 0,
+    "photoSeconds": 0,
+    "archiveSeconds": 0,
+    "notes": ""
+  },
+  "querySchema": {
+    "id": "Q01",
+    "isAnswerable": true,
+    "conditions": [
+      "new_category | different_angle | same_shape_diff_color | same_color_diff_shape | absent | blur | occlusion"
+    ],
+    "targetItemIds": ["item id known only to independent query setter"],
+    "returnedTop20": ["item id returned by TideTrace; up to 20 unique ids"],
+    "humanReviewed": true,
+    "reviewOutcome": "confirmed | no_match | unresolved",
+    "falseConfirmedCount": 0,
+    "querySeconds": 0,
+    "manualSearchSeconds": 0
+  }
+}

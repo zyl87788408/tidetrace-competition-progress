@@ -1,0 +1,29 @@
+{
+  "name": "TideTrace｜拾证",
+  "short_name": "拾证",
+  "description": "让过去的环境调查能够回答未来才出现的问题。",
+  "lang": "zh-CN",
+  "start_url": "/#/home",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#C96442",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "拍照采集",
+      "url": "/#/capture"
+    },
+    {
+      "name": "跨时间检索",
+      "url": "/#/search"
+    }
+  ]
+}

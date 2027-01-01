@@ -1,0 +1,102 @@
+{
+  "method": "Linux Chromium, synthetic engineering fixtures and deterministic test worker",
+  "status": "passed",
+  "steps": [
+    {
+      "name": "landing_rendered",
+      "status": "passed"
+    },
+    {
+      "name": "login_and_project_creation",
+      "status": "passed"
+    },
+    {
+      "name": "batch_created_from_capture_ui",
+      "status": "passed"
+    },
+    {
+      "name": "dynamic_categories_created",
+      "status": "passed"
+    },
+    {
+      "name": "offline_reload_restores_authenticated_capture",
+      "status": "passed"
+    },
+    {
+      "name": "offline_capture_indexeddb_and_automatic_idempotent_sync",
+      "status": "passed"
+    },
+    {
+      "name": "single_photo_grid_detection_perspective_cells_and_vectors",
+      "status": "passed"
+    },
+    {
+      "name": "search_compare_zoom_pan_sync_favorite_and_keyboard",
+      "status": "passed"
+    },
+    {
+      "name": "search_batch_review",
+      "status": "passed"
+    },
+    {
+      "name": "cross_time_search_real_worker_roundtrip",
+      "status": "passed"
+    },
+    {
+      "name": "search_human_feedback_and_retrospective_reclassification",
+      "status": "passed"
+    },
+    {
+      "name": "manual_review_bbox_and_perspective_correction",
+      "status": "passed"
+    },
+    {
+      "name": "withdraw_restore_and_revision_revert",
+      "status": "passed"
+    },
+    {
+      "name": "traceable_csv_and_pdf_browser_downloads",
+      "status": "passed"
+    },
+    {
+      "name": "worker_guide_batch_effort_edit_and_reindex_buttons",
+      "status": "passed"
+    },
+    {
+      "name": "zh_en_switch",
+      "status": "passed"
+    },
+    {
+      "name": "mobile_390px_layout_without_horizontal_overflow",
+      "status": "passed"
+    },
+    {
+      "name": "shipped_sampling_mat_and_perspective_grid_detection_evidence",
+      "status": "passed"
+    },
+    {
+      "name": "primary_pages_browser_screenshots",
+      "status": "passed"
+    },
+    {
+      "name": "sidebar_collapse_and_focus_mode",
+      "status": "passed"
+    },
+    {
+      "name": "light_dark_and_system_theme_controls",
+      "status": "passed"
+    },
+    {
+      "name": "desktop_viewport_and_browser_scale_matrix",
+      "status": "passed"
+    },
+    {
+      "name": "logout",
+      "status": "passed"
+    },
+    {
+      "name": "browser_network_console_and_exception_cleanliness",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "tidetrace",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "TideTrace | 拾证 — traceable, re-investigable environmental evidence archive",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "launch": "node scripts/setup.mjs && node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "setup": "node scripts/setup.mjs",
+    "backup": "node scripts/backup.mjs",
+    "restore": "node scripts/restore.mjs",
+    "worker-token": "node scripts/worker-token.mjs",
+    "test": "node --test --test-reporter=spec tests/*.test.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "test:blind": "node scripts/blind-test-score.mjs"
+  }
+}

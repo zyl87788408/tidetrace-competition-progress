@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="297mm" height="297mm">
+  <title>TideTrace four-fiducial 3×3 sampling mat</title>
+  <desc>Print at 100% scale on matte white paper. The centres of the four solid black squares define the sampling field and the 3×3 grid boundaries.</desc>
+  <rect width="1000" height="1000" fill="#fff"/>
+  <rect x="18" y="18" width="964" height="964" rx="8" fill="none" stroke="#c9d5d2" stroke-width="2"/>
+  <g fill="none" stroke="#88a09a" stroke-width="2">
+    <path d="M112 70H888M930 112V888M888 930H112M70 888V112"/>
+    <path d="M70 356.667H930M70 643.333H930"/>
+    <path d="M356.667 70V930M643.333 70V930"/>
+  </g>
+  <g fill="#000">
+    <rect x="36" y="36" width="68" height="68"/>
+    <rect x="896" y="36" width="68" height="68"/>
+    <rect x="896" y="896" width="68" height="68"/>
+    <rect x="36" y="896" width="68" height="68"/>
+  </g>
+  <g fill="#607780" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">
+    <text x="213" y="54">1</text><text x="500" y="54">2</text><text x="787" y="54">3</text>
+    <text x="213" y="340">4</text><text x="500" y="340">5</text><text x="787" y="340">6</text>
+    <text x="213" y="627">7</text><text x="500" y="627">8</text><text x="787" y="627">9</text>
+  </g>
+  <text x="70" y="973" fill="#607780" font-family="Arial, sans-serif" font-size="17">TideTrace · print 100% · one item per cell · keep fiducials unobstructed</text>
+</svg>

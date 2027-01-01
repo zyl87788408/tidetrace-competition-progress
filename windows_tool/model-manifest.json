@@ -1,0 +1,13 @@
+{
+  "name": "dinov2-small-onnx",
+  "filename": "dinov2-small.onnx",
+  "url": "https://huggingface.co/onnx-community/dinov2-small-ONNX/resolve/08c606e3123472a388efa59181b677d428f69bbd/onnx/model.onnx",
+  "repository": "https://huggingface.co/onnx-community/dinov2-small-ONNX",
+  "revision": "08c606e3123472a388efa59181b677d428f69bbd",
+  "baseModel": "https://huggingface.co/facebook/dinov2-small",
+  "sha256": "6266c3cd72db6953cecdcbfeab9422a9f783d96f1a4e296ba70ffbac43b54a18",
+  "sizeBytes": 88513997,
+  "input": "pixel_values: float32[1,3,224,224]",
+  "preprocessing": "RGB, shortest edge 256, center crop 224, ImageNet mean/std",
+  "embedding": "CLS token from last_hidden_state, 384 dimensions, L2-normalized"
+}
