@@ -12,3 +12,7 @@
 - [发布清单](https://zylnb666.xyz/tidetrace-download/windows-build-info.json)和[校验文件](https://zylnb666.xyz/tidetrace-download/SHA256SUMS.txt)记录 EXE 和便携包版本及完整性。
 - EXE 使用 Linux NSIS `makensis` 构建。此构建未做 Authenticode 签名。
 - 现场效果、真实手机离线同步与独立第三方盲测仍待完成。 [盲测记录模板](../docs/blind_test_template.json)
+
+## 实拍照片核验
+
+已用 DINOv2-small ONNX 对 10 张 TACO 实拍档案照片和 2 张独立查询图完成小样检索。瓶和罐查询各自的首位候选均与查询类别一致。 [结果和图片来源](real-photo-test.md)

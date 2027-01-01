@@ -1,0 +1,143 @@
+{
+  "project": "prj_3e43c3b5-55a1-419d-951f-21124ffbdf27",
+  "model": "dinov2-small-onnx",
+  "archived": 10,
+  "shots": [
+    {
+      "id": "job_e99f74c1-9b33-4244-8c81-aeec1c846c50",
+      "kind": "透明塑料瓶",
+      "file": "taco-1408-4498.jpg",
+      "ms": 79,
+      "rank": [
+        {
+          "item": "TT-20261228-2265",
+          "kind": "透明塑料瓶",
+          "file": "taco-1490-4756.jpg",
+          "score": 0.418277
+        },
+        {
+          "item": "TT-20261228-D3C8",
+          "kind": "饮料罐",
+          "file": "taco-1483-4712.jpg",
+          "score": 0.36784
+        },
+        {
+          "item": "TT-20261228-ED70",
+          "kind": "透明塑料瓶",
+          "file": "taco-1307-4053.jpg",
+          "score": 0.341735
+        },
+        {
+          "item": "TT-20261230-EA06",
+          "kind": "透明塑料瓶",
+          "file": "taco-1467-4658.jpg",
+          "score": 0.304649
+        },
+        {
+          "item": "TT-20261230-9E3D",
+          "kind": "饮料罐",
+          "file": "taco-1308-4060.jpg",
+          "score": 0.259604
+        },
+        {
+          "item": "TT-20261230-8B5E",
+          "kind": "塑料瓶盖",
+          "file": "taco-140-511.jpg",
+          "score": 0.248588
+        },
+        {
+          "item": "TT-20261228-3631",
+          "kind": "纸杯",
+          "file": "taco-1306-4051.jpg",
+          "score": 0.203886
+        },
+        {
+          "item": "TT-20261228-2AEB",
+          "kind": "饮料罐",
+          "file": "taco-1395-4464.jpg",
+          "score": 0.171958
+        },
+        {
+          "item": "TT-20261230-71DE",
+          "kind": "纸杯",
+          "file": "taco-1373-4408.jpg",
+          "score": 0.154933
+        },
+        {
+          "item": "TT-20261228-9F06",
+          "kind": "塑料瓶盖",
+          "file": "taco-1498-4780.jpg",
+          "score": 0.072869
+        }
+      ]
+    },
+    {
+      "id": "job_e6ad700d-8d3c-4ae6-85c1-d679b3504bd4",
+      "kind": "饮料罐",
+      "file": "taco-1401-4477.jpg",
+      "ms": 85,
+      "rank": [
+        {
+          "item": "TT-20261230-9E3D",
+          "kind": "饮料罐",
+          "file": "taco-1308-4060.jpg",
+          "score": 0.499841
+        },
+        {
+          "item": "TT-20261228-3631",
+          "kind": "纸杯",
+          "file": "taco-1306-4051.jpg",
+          "score": 0.411623
+        },
+        {
+          "item": "TT-20261228-2265",
+          "kind": "透明塑料瓶",
+          "file": "taco-1490-4756.jpg",
+          "score": 0.338021
+        },
+        {
+          "item": "TT-20261228-D3C8",
+          "kind": "饮料罐",
+          "file": "taco-1483-4712.jpg",
+          "score": 0.33065
+        },
+        {
+          "item": "TT-20261230-71DE",
+          "kind": "纸杯",
+          "file": "taco-1373-4408.jpg",
+          "score": 0.326223
+        },
+        {
+          "item": "TT-20261228-2AEB",
+          "kind": "饮料罐",
+          "file": "taco-1395-4464.jpg",
+          "score": 0.319549
+        },
+        {
+          "item": "TT-20261230-EA06",
+          "kind": "透明塑料瓶",
+          "file": "taco-1467-4658.jpg",
+          "score": 0.231637
+        },
+        {
+          "item": "TT-20261228-ED70",
+          "kind": "透明塑料瓶",
+          "file": "taco-1307-4053.jpg",
+          "score": 0.145374
+        },
+        {
+          "item": "TT-20261230-8B5E",
+          "kind": "塑料瓶盖",
+          "file": "taco-140-511.jpg",
+          "score": 0.105226
+        },
+        {
+          "item": "TT-20261228-9F06",
+          "kind": "塑料瓶盖",
+          "file": "taco-1498-4780.jpg",
+          "score": 0.03407
+        }
+      ]
+    }
+  ]
+}

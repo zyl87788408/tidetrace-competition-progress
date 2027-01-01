@@ -4,7 +4,7 @@
 
 拾证为海岸、河流和社区清理调查保存逐件视觉证据。志愿者记录原图、时间、地点和批次。以后出现新的调查问题，研究人员可用新照片检索历史证据，再人工复核和重新统计。
 
-![拾证工作台](submission/design/home.png)
+![拾证真实照片检索原型](submission/design/real-photo-search.png)
 
 ## 比赛材料
 
@@ -21,13 +21,15 @@
 
 [评委在线 Demo](https://zylnb666.xyz/tidetrace-demo/) · [一分钟真实操作录屏](https://zylnb666.xyz/tidetrace-demo/watch.html)
 
-免登录，提供合成样本的历史候选对照、原始证据和批次分析。公开演示为只读。
+免登录，提供真实垃圾照片的历史候选对照、原始证据和批次分析。已用 DINOv2 对 10 张档案照片和 2 张查询照片运行推理。公开演示为只读。
+
+[实拍小样测试报告](submission/real-photo-test.md) · [neXus 检查点 3 项目说明与周进度](submission/nexus-checkpoint-3.md)
 
 ## 体验软件
 
 [打开 Windows 下载站](https://zylnb666.xyz/tidetrace-download/) · [下载 x64 安装器](https://zylnb666.xyz/tidetrace-download/TideTrace-Setup-x64.exe)
 
-Windows 桌面宿主基于 .NET 10 和 WebView2。安装包内置 Node.js、Python、WebView2 安装组件及 DINOv2-small ONNX 模型。工程样片来自测试环境，真实场地表现将通过独立盲测记录。
+Windows 桌面宿主基于 .NET 10 和 WebView2。安装包内置 Node.js、Python、WebView2 安装组件及 DINOv2-small ONNX 模型。一分钟录屏展示 TACO 实拍照片的小样检索。实际外业表现将通过独立盲测记录。
 
 ## 源码
 

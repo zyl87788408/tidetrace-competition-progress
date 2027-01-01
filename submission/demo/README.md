@@ -4,7 +4,7 @@
 
 [在线播放](https://zylnb666.xyz/tidetrace-demo/watch.html) · [下载 MP4](tidetrace-60s-live.mp4) · [打开评委 Demo](https://zylnb666.xyz/tidetrace-demo/)
 
-录制于实际公开 Demo。画面依次展示打开示例、切换候选、查看原始证据、进入批次分析。使用公开只读的合成样本。
+录制于实际公开 Demo。画面依次展示打开示例、切换候选、查看原始证据、进入批次分析。使用 TACO 公开真实垃圾照片和 DINOv2 实际检索。 [测试与来源](../real-photo-test.md)
 
 ## 46 秒界面样片
 
